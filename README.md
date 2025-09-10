@@ -40,7 +40,7 @@ pavani should pay 200.0
 ---
 
 ## 📸 Screenshot
-https://drive.google.com/file/d/1OEZ4_HxNBKr7BqWkCdTINTXlEgZ03w9k/view?usp=drivesdk
+<img width="783" height="419" alt="Screenshot 2025-09-10 184722" src="https://github.com/user-attachments/assets/015b87cf-2848-4d82-9f02-85c59dd61df5" />
 
 ## 🚀 How to Run
 
@@ -68,3 +68,4 @@ https://drive.google.com/file/d/1OEZ4_HxNBKr7BqWkCdTINTXlEgZ03w9k/view?usp=drive
 * Add a menu-based system for continuous operations
 * Store expense history in a file
 * Build a GUI (Swing/JavaFX) for better user interaction
+
