@@ -1,31 +1,70 @@
-# Expense Splitter (Java Project)
+# 💰 Expense Splitter (Java Project)
 
-## 📌 Overview
 A simple Java console application to split group expenses fairly.  
-Users enter participants and their expenses, and the program calculates how much each person should pay or receive.
+Users enter participants and their expenses, and the program calculates how much each person should pay or receive.  
 
-## 🚀 Features
-- Add participants
-- Record expenses
-- Calculate fair share for each person
-- Show balances (who should pay or receive)
+## ✨ Features
+- Add participants  
+- Record expenses  
+- Calculate fair share for each person  
+- Show balances (who should pay or receive)  
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 - Java (OOP, Collections, Scanner)
 
-## 🔍 Example Run
-Enter number of participants: 3
-Enter name of participant 1: Alice
-Enter name of participant 2: Bob
-Enter name of participant 3: Charlie
+## ▶️ Example Run
 
-Enter number of expenses: 2
-Enter who paid: Alice
-Enter amount: 300
-Enter who paid: Bob
-Enter amount: 150
+```bash
+Enter number of participants: 3  
+Enter name of participant 1: mouni  
+Enter name of participant 2: kundu  
+Enter name of participant 3: pavani  
 
+Enter number of expenses: 2  
+Enter who paid: mouni  
+Enter amount: 500  
+
+Enter who paid: kundu  
+Enter amount: 100  
+````
+
+**Output:**
+
+```bash
 --- Final Balances ---
-Alice should receive 150.0
-Bob is settled up.
-Charlie should pay 150.0
+mouni should receive 300.0  
+kundu should pay 100.0  
+pavani should pay 200.0  
+```
+
+---
+
+## 📸 Screenshot
+https://drive.google.com/file/d/1OEZ4_HxNBKr7BqWkCdTINTXlEgZ03w9k/view?usp=drivesdk
+
+## 🚀 How to Run
+
+1. Clone the repository
+
+   ```bash
+   git clone https://github.com/YaddalapuriSaimounika/Expense-Splitter-Java.git
+   cd Expense-Splitter-Java
+   ```
+2. Compile the files
+
+   ```bash
+   javac *.java
+   ```
+3. Run the program
+
+   ```bash
+   java Main
+   ```
+
+---
+
+## 📌 Future Improvements
+
+* Add a menu-based system for continuous operations
+* Store expense history in a file
+* Build a GUI (Swing/JavaFX) for better user interaction
